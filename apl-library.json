@@ -1,0 +1,20 @@
+{
+  "name": "graphiti_core",
+  "package": "graphiti-core",
+  "version": "1.0.0",
+  "title": "مكتبة graphiti_core — مكتبة graphiti_core للغة APL للغة APL",
+  "description": "مكتبة graphiti_core للغة APL. كلمات عربية للغة APL تلف حزمة graphiti_core.",
+  "entry": "graphiti_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graphiti-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graphiti_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graphiti_core"
+}
